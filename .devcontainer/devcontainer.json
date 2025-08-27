@@ -1,0 +1,16 @@
+{
+  "name": "React Native Dev",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-typescript-next",
+        "esbenp.prettier-vscode",
+        "zeitnergmbh.auto-git",
+        "GitHub.vscode-pull-request-github"
+      ]
+    }
+  },
+  "postCreateCommand": "bash -lc 'test -d project/ && cd code/main && npm install || true'",
+  "postStartCommand": "bash -lc 'git config user.name \"${GIT_AUTHOR_NAME:-codespaces-autogit}\" && git config user.email \"${GIT_AUTHOR_EMAIL:-codespaces-autogit@users.noreply.github.com}\"'"
+
+}

@@ -1,0 +1,6 @@
+{
+  "editor.formatOnSave": true,
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "git.postCommitCommand": "push"
+}
