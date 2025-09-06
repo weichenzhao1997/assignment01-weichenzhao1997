@@ -1,1 +1,94 @@
 /* CSS styles */
+* {
+    background-color: lightblue;
+}
+
+body {
+    font-family: 'American Typewriter', serif;
+}
+
+header {
+    color: #000000;
+    padding: 28px 20px;
+}
+
+p {
+    line-height: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 20px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 3px 6px;
+    border: 5px solid lavender;
+    text-decoration: none;
+    color: cornflowerblue;
+}
+
+.header-format {
+    text-align: center;
+}
+
+#about-format {
+    width: 600px;
+    border-style: solid;
+    border-width: 5px 20px 10px 5px;
+    border-color: cornflowerblue;
+    margin: 60px;
+}
+
+#skills-format {
+    width: 600px;
+    border-style: solid;
+    border-width: 5px 5px 10px 20px;
+    border-color: lemonchiffon;
+    margin: 40px 40px 60px 140px;
+}
+
+#list-format {
+    line-height: 1.5;
+}
+
+#about-align {
+    margin-left: 15px;
+}
+
+#skills-align {
+    margin-left: 300px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding: 3px 6px;
+    }
+
+    #about-format,
+    #skills-format {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+
+}

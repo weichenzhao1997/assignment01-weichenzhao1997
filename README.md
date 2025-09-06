@@ -5,27 +5,27 @@
 
 ### 1. HTML Structure  
 - Complete the [`index.html`](project/index.html) page with:  
-  - Your **name** (as a heading).  
-  - A **short bio** (as one or two paragraphs).  
-  - An **image of yourself** or something that represents you.  
-  - At least one **list** (e.g., hobbies, skills, or favorite things).  
-  - At least one **link** (to your LinkedIn, GitHub, or a favorite website).  
-  - Use at least one **semantic tag** (`<header>`, `<main>`, `<footer>`).  
+  - Your **name** (as a heading).  done
+  - A **short bio** (as one or two paragraphs).  done
+  - An **image of yourself** or something that represents you.  done
+  - At least one **list** (e.g., hobbies, skills, or favorite things).  done
+  - At least one **link** (to your LinkedIn, GitHub, or a favorite website).  done
+  - Use at least one **semantic tag** (`<header>`, `<main>`, `<footer>`).  done
 
 ### 2. CSS Styling  
 - Apply styling using the **external [`styles.css`](project/styles.css) file**.  
 - Use at least:  
-  - One **element selector**, one **class selector**, one **ID selector**.  
-  - Text styling: `font-family`, `font-size`, `color`, `text-align`.  
-  - **Box model** properties (padding, margin, border) on at least one element.  
+  - One **element selector** done, one **class selector**, one **ID selector**.  done
+  - Text styling: `font-family`, `font-size`, `color`, `text-align`.  <text-align> done
+  - **Box model** properties (padding, margin, border) on at least one element.  done
 
 ### 3. Layout  
-- Use at least one block element and one inline element(e.g., `<p>` and `<a>`).  
-- Add one **inline-block** or **flexbox container** (e.g., layout hobbies or images side by side).  
+- Use at least one block element and one inline element(e.g., `<p>` and `<a>`).  done
+- Add one **inline-block** or **flexbox container** (e.g., layout hobbies or images side by side).  done
 
 ### 4. Responsive Design  
-- Include the **viewport meta tag**.  
-- Add at least one **media query** (e.g., change background color or text size when the screen width ≤ 600px).   
+- Include the **viewport meta tag**.  done
+- Add at least one **media query** (e.g., change background color or text size when the screen width ≤ 600px).   done
 
 ---
 
